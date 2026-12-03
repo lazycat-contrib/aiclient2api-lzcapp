@@ -41,7 +41,7 @@ application:
 services:
   aiclient2api:
     # justlikemaki/aiclient-2-api:2.11.5.2
-    # upstream: justlikemaki/aiclient-2-api:3.8.0
-    image: registry.lazycat.cloud/czyt/justlikemaki/aiclient-2-api:b5fb4fccec9f134a
+    # upstream: justlikemaki/aiclient-2-api:3.8.1
+    image: registry.lazycat.cloud/czyt/justlikemaki/aiclient-2-api:dd386558ef724e33
     binds:
       - /lzcapp/var/configs:/app/configs
